@@ -1,0 +1,19 @@
+Test Case Generation Requirements
+
+1. Login Functionality
+The system shall allow users to log in with a valid username and password.
+- Precondition: User is on the login page.
+- Steps:
+  1. Enter valid username.
+  2. Enter valid password.
+  3. Click the "Login" button.
+- Expected Output: User is redirected to the dashboard.
+
+2. Invalid Login
+The system shall display an error message for invalid credentials.
+- Precondition: User is on the login page.
+- Steps:
+  1. Enter invalid username.
+  2. Enter invalid password.
+  3. Click the "Login" button.
+- Expected Output: "Invalid credentials" error message is displayed.

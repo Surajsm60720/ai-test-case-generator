@@ -1,0 +1,42 @@
+User Management System - Requirements Document
+
+1. Login Functionality
+The system shall allow users to log in with a valid username and password.
+Users must be redirected to the dashboard upon successful login.
+Invalid credentials shall display an error message.
+
+2. User Registration
+The system shall allow new users to register by providing:
+- Username
+- Email address
+- Password (minimum 8 characters)
+The system must validate email format before registration.
+
+3. Profile Update
+Users shall be able to update their profile information including:
+- Name
+- Email
+- Phone number
+- Profile picture
+Changes must be saved to the database.
+
+4. Password Reset
+The system shall provide a password reset functionality.
+Users must receive a reset link via email.
+The reset link shall expire after 24 hours.
+
+5. Search Users
+Administrators shall be able to search for users by:
+- Username
+- Email
+- Registration date
+Search results must be paginated (10 users per page).
+
+6. Delete User
+Administrators shall be able to delete user accounts.
+A confirmation prompt must be displayed before deletion.
+Deleted users cannot be recovered.
+
+7. Session Management
+The system shall automatically log out users after 30 minutes of inactivity.
+Users must be able to manually log out at any time.
